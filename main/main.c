@@ -17,8 +17,8 @@
 #include <esp_http_server.h>
 #include "driver/i2c_master.h"
 
-#define username "Kosimin"
-#define wifi_password "adithya123"
+#define username "green lantern"
+#define wifi_password "9876543210"
 
 #define SDA GPIO_NUM_21
 #define SCL GPIO_NUM_22
