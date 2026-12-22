@@ -28,7 +28,7 @@ Place the sensor flat and still, average a few hundred readings, and use the
 averages as offsets in `main/main.c`. The values there are for my sensor
 and need to be redone for yours.
 
-## Lmitations
+## Limitations
 
 - Roll and pitch come straight from the accelerometer, so they are noisy
   when the board moves quickly.
